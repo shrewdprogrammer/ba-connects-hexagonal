@@ -4,6 +4,11 @@
 
 Built as a **System Integration and Architecture** project to demonstrate the **Hexagonal Architecture (Ports & Adapters)** pattern in a real, working web application.
 
+**Accounts You Can Use :**
+niel@admin.com   niel1234
+patrick@prof.com patrick1234
+nath@client.com  nath1234
+
 ## Screenshots
 
 | Landing page | Client dashboard |
