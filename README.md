@@ -4,10 +4,19 @@
 
 Built as a **System Integration and Architecture** project to demonstrate the **Hexagonal Architecture (Ports & Adapters)** pattern in a real, working web application.
 
-![Architecture](https://img.shields.io/badge/architecture-hexagonal-244a43)
-![Frontend](https://img.shields.io/badge/frontend-vanilla%20JS-b7794b)
-![Backend](https://img.shields.io/badge/backend-Firebase-orange)
-![Server](https://img.shields.io/badge/server-Express-lightgrey)
+## Screenshots
+
+| Landing page | Client dashboard |
+|---|---|
+| ![Landing page](doc/landingpage.png) | ![Client dashboard](doc/client.png) |
+
+| Professional dashboard | Admin dashboard |
+|---|---|
+| ![Professional dashboard](doc/professional.png) | ![Admin dashboard](doc/admin.png) |
+
+### Workspace chat
+
+![Workspace chat](doc/workspacechat.png)
 
 ---
 
