@@ -5,7 +5,9 @@
   "scripts": {
     "start": "node server/app.js",
     "dev": "node --watch server/app.js",
-    "check": "node scripts/check-layers.js"
+    "check": "node scripts/check-hexagon.js",
+    "test:core": "node scripts/smoke-core.js",
+    "migrate": "node scripts/migrate-to-hexagonal.js"
   },
   "dependencies": { "express": "^4.19.2" }
 }

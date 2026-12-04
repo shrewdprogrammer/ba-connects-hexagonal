@@ -4,16 +4,12 @@
    client-dashboard.html, professional-dashboard.html, admin-dashboard.html
 
    Rules for this file:
-     - talks ONLY to BA.services (business layer)
+     - talks ONLY to BA.services (the core's inbound ports)
      - no Firebase, no db / auth objects, no BA.data / BA.core
      - owns everything visual: DOM, modals, toasts, theme, tabs, HTML builders
 
    Load order in every page:
-     firebase-app-compat.js, firebase-auth-compat.js, firebase-firestore-compat.js,
-     (firebase-storage-compat.js on dashboards),
-     Data/firebase.js, Data/repositories.js,
-     Business/core.js, auth.js, requests.js, users.js,
-     then this file.
+     Firebase CDN scripts, then bootstrap/loadHexagon.js (builds BA.services), then this file.
    ========================================================= */
 
 const S = BA.services;
