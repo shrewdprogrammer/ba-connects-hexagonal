@@ -4,10 +4,25 @@
 
 Built as a **System Integration and Architecture** project to demonstrate the **Hexagonal Architecture (Ports & Adapters)** pattern in a real, working web application.
 
-**Accounts You Can Use :**
-niel@admin.com   niel1234
-patrick@prof.com patrick1234
-nath@client.com  nath1234
+<p align="center">
+  <a href="https://ba-connects-hexagonal.onrender.com/">
+    <img src="https://img.shields.io/badge/%F0%9F%9A%80%20LIVE%20DEMO-Open%20BA%20Connects-244a43?style=for-the-badge" alt="Live Demo" />
+  </a>
+</p>
+
+## 🌐 Live Demo
+
+**👉 [https://ba-connects-hexagonal.onrender.com](https://ba-connects-hexagonal.onrender.com/)**
+
+> ⏳ **Note:** the site is on Render's free tier, so the first load may take 30 to 60 seconds while the server wakes up.
+
+### 🔑 Demo Accounts
+
+| Role | Email | Password |
+|---|---|---|
+| **Admin** | `niel@admin.com` | `niel1234` |
+| **Professional** | `patrick@prof.com` | `patrick1234` |
+| **Client** | `nath@client.com` | `nath1234` |
 
 ## Screenshots
 
