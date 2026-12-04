@@ -277,7 +277,7 @@ npm run test:core   # Core runs without Firebase or a DOM. All good.
 
 ## 12. Author
 
-**Niel P. Estigoy**
+**Niel P. Estigoy, Sean Mendoza, Patrick Simara, Nathaniel Orlina**
 System Integration and Architecture project
 
 ---
